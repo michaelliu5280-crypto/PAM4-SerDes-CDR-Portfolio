@@ -1,0 +1,3 @@
+sj_frequency_MHz,tx_sj_UI,simulated_symbols,eye_width_upper_ps,eye_width_center_ps,eye_width_lower_ps,eye_area_center_Vps,com_dB,vec_dB,ser_fraction
+5,0.25,80000,2.7318,3.6009,2.7298,0.2145,1.9221,13.7119,0.006
+100,0.25,80000,0,0.0472,0,0.0039,0.0158,44.782,0.0517

@@ -1,0 +1,5 @@
+cdr_order,reference_offset_ppm,frequency_tracking_gain,simulated_symbols,phase_mean_UI_est,phase_pp_UI_est,eye_width_center_ps,eye_area_center_Vps,com_dB,vec_dB,eye_linearity,ser_fraction
+1,0,,80000,0.44,,6.9585,0.624,5.2326,6.8584,0.9949,0.005
+1,100,,80000,0.535,0.05,6.8762,0.6199,1.4757,15.3901,0.8886,0.0072
+2,100,0.00048828125,80000,0.445,0.13,6.3967,0.5559,4.8493,7.3534,0.9948,0.0037
+2,100,0.0001220703125,80000,0.44,0.065,6.6672,0.5874,5.0558,7.0689,0.9949,0.0048
